@@ -2,7 +2,7 @@
 
 [Open the audio scene generator](https://freebeat.ai/music-generator/seed-audio-1.5?utm_source=github&utm_medium=awesome_repo&utm_campaign=seed_audio_1_5)
 
-Three original scene prompts with playable renders. Set the voice first, give the exact lines, then place music, ambience and effects around them. These previews were generated in Freebeat using **Seed Audio 1.0**. [Open the current Seed Audio studio](https://freebeat.ai/music-generator/seed-audio-1.0) to try the same model.
+Three original scene prompts with playable renders. Set the voice first, give the exact lines, then place music, ambience and effects around them. These previews were generated in Freebeat using **Seed Audio 1.5 Speech**. [Open Seed Audio 1.5 on Freebeat](https://freebeat.ai/music-generator?model=257&utm_source=github&utm_medium=awesome_repo&utm_campaign=seed_audio_1_5) to try the same model.
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Install the skill](SKILL.md)
 

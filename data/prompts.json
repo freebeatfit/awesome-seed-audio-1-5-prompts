@@ -4,7 +4,7 @@
     "title": "Last Train",
     "kind": "text-to-audio",
     "creator": "Freebeat",
-    "rendered_with": "Seed Audio 1.0",
+    "rendered_with": "Seed Audio 1.5 Speech",
     "prompt_file": "data/prompts/train-platform.txt",
     "preview_file": "previews/train-platform.mp3",
     "try_url": "https://freebeat.ai/music-generator/seed-audio-1.5?utm_source=github&utm_medium=awesome_repo&utm_campaign=seed_audio_1_5#train-platform"
@@ -14,7 +14,7 @@
     "title": "Late-Night Radio",
     "kind": "text-to-audio",
     "creator": "Freebeat",
-    "rendered_with": "Seed Audio 1.0",
+    "rendered_with": "Seed Audio 1.5 Speech",
     "prompt_file": "data/prompts/late-night-radio.txt",
     "preview_file": "previews/late-night-radio.mp3",
     "try_url": "https://freebeat.ai/music-generator/seed-audio-1.5?utm_source=github&utm_medium=awesome_repo&utm_campaign=seed_audio_1_5#late-night-radio"
@@ -24,7 +24,7 @@
     "title": "Coffee Spot",
     "kind": "text-to-audio",
     "creator": "Freebeat",
-    "rendered_with": "Seed Audio 1.0",
+    "rendered_with": "Seed Audio 1.5 Speech",
     "prompt_file": "data/prompts/coffee-spot.txt",
     "preview_file": "previews/coffee-spot.mp3",
     "try_url": "https://freebeat.ai/music-generator/seed-audio-1.5?utm_source=github&utm_medium=awesome_repo&utm_campaign=seed_audio_1_5#coffee-spot"
